@@ -1,0 +1,26 @@
+{
+  "name": "instagram-profile-finder",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node post-build.js",
+    "build:check": "vue-tsc --noEmit && vite build && node post-build.js",
+    "preview": "vite preview",
+    "postbuild": "node post-build.js"
+  },
+  "dependencies": {
+    "vue": "^3.4.15"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "@vitejs/plugin-vue": "^5.0.3",
+    "autoprefixer": "^10.4.17",
+    "postcss": "^8.4.33",
+    "tailwindcss": "^3.4.1",
+    "typescript": "~5.3.3",
+    "vite": "^5.0.11",
+    "vue-tsc": "^2.0.6"
+  }
+}

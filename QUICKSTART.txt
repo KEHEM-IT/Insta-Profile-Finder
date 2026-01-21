@@ -1,0 +1,93 @@
+╔════════════════════════════════════════════════════════════════╗
+║         INSTAGRAM PROFILE FINDER - QUICK START GUIDE          ║
+╚════════════════════════════════════════════════════════════════╝
+
+📦 SETUP (One-time):
+────────────────────────────────────────────────────────────────
+1. Copy the 3 icon files (icon16.png, icon48.png, icon128.png) 
+   to this directory
+
+2. Open terminal/command prompt here and run:
+   npm install
+
+3. Build the extension:
+   
+   Windows:  build.bat
+   Mac/Linux: chmod +x build.sh && ./build.sh
+
+4. Load in Chrome:
+   - Open chrome://extensions/
+   - Enable "Developer mode" (top-right)
+   - Click "Load unpacked"
+   - Select the "dist" folder
+
+
+🚀 HOW TO USE:
+────────────────────────────────────────────────────────────────
+
+METHOD 1: AUTO-CAPTURE (Recommended)
+────────────────────────────────────
+1. Open Google and search: site:instagram.com "photographer"
+2. Click on Instagram profile links from search results
+3. The extension automatically captures profile data!
+4. Click extension icon to view all captured profiles
+5. Export to CSV when done
+
+
+METHOD 2: MANUAL CAPTURE
+─────────────────────────
+1. Open any Instagram profile page
+2. Click the extension icon
+3. Click "Capture Current Page" button
+4. Profile data is saved
+5. Export to CSV when done
+
+
+📊 WHAT DATA IS CAPTURED:
+────────────────────────────────────────────────────────────────
+✓ Profile username
+✓ Verification status (blue checkmark)
+✓ Display name
+✓ Total posts count
+✓ Followers count
+✓ Following count
+✓ Biography/Description
+✓ Profile URL
+
+
+💡 TIPS:
+────────────────────────────────────────────────────────────────
+• Auto-capture works automatically when you visit Instagram profiles
+• You can manually capture if auto-capture misses something
+• Click "Refresh" button to reload your saved profiles
+• Remove individual profiles with the trash icon
+• Clear all profiles with "Clear All" button
+• Export creates a CSV file you can open in Excel
+
+
+⚠️ TROUBLESHOOTING:
+────────────────────────────────────────────────────────────────
+Problem: "Failed to capture profile"
+Solution: Refresh the Instagram page and try again
+
+Problem: No data showing
+Solution: Click the "Refresh" button in the extension popup
+
+Problem: Extension not working
+Solution: Make sure you're on instagram.com and the page is fully loaded
+
+
+🎯 BEST PRACTICES:
+────────────────────────────────────────────────────────────────
+• Wait 2-3 seconds after page loads before moving to next profile
+• Don't open too many profiles too quickly (rate limiting)
+• Export your data regularly to avoid losing it
+• Keep the extension popup open to see real-time updates
+
+
+📧 NEED HELP?
+────────────────────────────────────────────────────────────────
+Check the INSTALL.txt file for detailed installation instructions.
+
+
+Happy Profile Hunting! 🎉

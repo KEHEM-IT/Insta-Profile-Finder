@@ -1,0 +1,83 @@
+# Instagram Profile Finder - Setup Instructions
+
+## Prerequisites
+- Node.js (v16 or higher)
+- npm or yarn
+
+## Installation Steps
+
+1. Install dependencies:
+```bash
+npm install
+```
+
+2. Create icon files (optional - you can use the icon.svg or create PNG icons):
+```bash
+# If you have Python with PIL installed:
+python create_icons.py
+
+# Or use the SVG icon (already created)
+```
+
+3. Build the extension:
+```bash
+npm run build
+```
+
+Or use the build script:
+```bash
+# Windows
+build.bat
+
+# Linux/Mac
+chmod +x build.sh
+./build.sh
+```
+
+## Load Extension in Chrome
+
+1. Open Chrome and go to `chrome://extensions/`
+2. Enable "Developer mode" (toggle in top right)
+3. Click "Load unpacked"
+4. Select the `dist` folder from this project
+5. The extension should now appear in your extensions list
+
+## How to Use
+
+1. Click the extension icon in Chrome toolbar
+2. Enter a Google search dork (default: `site:instagram.com "photographer"`)
+3. Click "Start Scraping"
+4. Wait for the extension to scrape profiles
+5. View results in the table
+6. Export to CSV if needed
+
+## Development
+
+Run in development mode:
+```bash
+npm run dev
+```
+
+## Features
+
+- Scrape Instagram profiles from Google search results
+- Extract profile information:
+  - Profile name
+  - Verification status
+  - Original name
+  - Total posts
+  - Followers count
+  - Following count
+  - Bio/Description
+  - Profile link
+- Display results in a table
+- Export to CSV
+- Store profiles in local storage
+
+## Tech Stack
+
+- Vue 3
+- TypeScript
+- Vite
+- Tailwind CSS
+- Font Awesome (CDN)

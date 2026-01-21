@@ -1,0 +1,78 @@
+========================================
+INSTAGRAM PROFILE FINDER - INSTALLATION
+========================================
+
+STEP 1: Install Dependencies
+-----------------------------
+Open terminal/command prompt in the Profile_Finder directory and run:
+
+    npm install
+
+
+STEP 2: Copy Icon Files
+------------------------
+Copy the three icon files (icon16.png, icon48.png, icon128.png) that were generated
+to the Profile_Finder directory root.
+
+
+STEP 3: Build the Extension
+----------------------------
+Run the build command:
+
+    npm run build
+
+Or use the build script:
+
+    Windows: build.bat
+    Linux/Mac: ./build.sh
+
+
+STEP 4: Load in Chrome
+----------------------
+1. Open Chrome browser
+2. Navigate to: chrome://extensions/
+3. Enable "Developer mode" (toggle switch in top-right corner)
+4. Click "Load unpacked" button
+5. Select the "dist" folder inside Profile_Finder directory
+6. The extension will now appear in your extensions list
+
+
+STEP 5: Usage
+-------------
+1. Click the extension icon in Chrome toolbar
+2. Default search query is already filled: site:instagram.com "photographer"
+3. Click "Start Scraping" button
+4. The extension will:
+   - Open Google search in a new tab
+   - Find Instagram profile links
+   - Scrape each profile for information
+   - Display results in a table
+5. You can export results to CSV using the "Export CSV" button
+
+
+FEATURES:
+---------
+✓ Scrape Instagram profiles from Google search results
+✓ Extract: Profile name, Verification status, Name, Posts, Followers, Following, Bio, Link
+✓ Display results in sortable table
+✓ Export to CSV
+✓ Store profiles in browser storage
+✓ Clear all profiles option
+
+
+TROUBLESHOOTING:
+----------------
+- If scraping doesn't work, refresh the page and try again
+- Make sure you're connected to the internet
+- Instagram may rate-limit requests if you scrape too many profiles quickly
+- Some profiles may not scrape correctly if Instagram changes their HTML structure
+
+
+TECH STACK:
+-----------
+- Vue 3 with Composition API
+- TypeScript
+- Vite for building
+- Tailwind CSS for styling
+- Font Awesome for icons
+- Chrome Extension Manifest V3

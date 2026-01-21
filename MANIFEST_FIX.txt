@@ -1,0 +1,65 @@
+╔════════════════════════════════════════════════════════════════╗
+║              MANIFEST ERROR - QUICK FIX                        ║
+╚════════════════════════════════════════════════════════════════╝
+
+ISSUE FIXED! ✓
+────────────────────────────────────────────────────────────────
+The manifest.json file has been copied to the dist folder.
+
+
+FINAL STEPS TO LOAD EXTENSION:
+────────────────────────────────────────────────────────────────
+
+1. Run this command to copy icon files:
+   
+   copy-icons.bat
+
+
+2. Verify dist folder has these files:
+   - manifest.json ✓ (already copied)
+   - icon16.png (will be copied by step 1)
+   - icon48.png (will be copied by step 1)
+   - icon128.png (will be copied by step 1)
+   - index.html ✓
+   - background.js ✓
+   - content.js ✓
+   - assets/ folder ✓
+
+
+3. Load in Chrome:
+   a. Open Chrome
+   b. Go to: chrome://extensions/
+   c. Enable "Developer mode" (top-right toggle)
+   d. Click "Load unpacked"
+   e. Select folder: D:\Web\Extensions\CHROME\Profile_Finder\dist
+   f. Done! ✓
+
+
+QUICK COMMAND:
+────────────────────────────────────────────────────────────────
+Just run:
+
+copy-icons.bat
+
+Then load the dist folder in Chrome!
+
+
+ALTERNATIVE (Manual Copy):
+────────────────────────────────────────────────────────────────
+If copy-icons.bat doesn't work, manually copy these files:
+- From: D:\Web\Extensions\CHROME\Profile_Finder\icon*.png
+- To: D:\Web\Extensions\CHROME\Profile_Finder\dist\
+
+
+WHAT'S IN DIST FOLDER NOW:
+────────────────────────────────────────────────────────────────
+✓ manifest.json (Chrome extension config)
+✓ index.html (Popup UI)
+✓ background.js (Background worker)
+✓ content.js (Instagram scraper)
+✓ assets/ (Vue app & styles)
+⚠ icon files (need to be copied - run copy-icons.bat)
+
+
+YOU'RE ALMOST THERE! 🚀
+Just run copy-icons.bat and load in Chrome!
